@@ -1,0 +1,8 @@
+#!/bin/sh
+cd ${0%/*} || exit 1
+. $WM_PROJECT_DIR/bin/tools/CleanFunctions
+
+cleanCase
+rm -f 0/alpha.water 0/U 0/p_rgh 0/k 0/omega 0/nut
+
+#------------------------------------------------------------------------------

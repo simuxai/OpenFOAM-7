@@ -1,0 +1,14 @@
+# interFoam BYOG
+
+Water/air VOF template based on the OpenFOAM-7 `DTCHull` case, with a
+transient adaptive timestep and no patch-specific function objects.
+
+The bundled coarse `blockMeshDict` exists only to make the template runnable
+on its own. In a SimuX BYOG run, CloudView preprocessing replaces the mesh
+dictionaries and SimuX renders all `0/` boundary fields for the uploaded
+mesh's patch names before `setFields` runs.
+
+The initial free-surface elevation is `0.244 m`. Change both `constant/hRef`
+and the upper z-coordinate in `system/setFieldsDict` when another water level
+is required. The default velocity is `(1.668 0 0) m/s`, gravity acts in -z,
+and the phases use the DTC water/air densities and viscosities.
